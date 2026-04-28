@@ -1,1 +1,1 @@
-pyTelegramBotAPI==4.15.0S
+pyTelegramBotAPI==4.15.0
